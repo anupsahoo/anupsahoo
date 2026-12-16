@@ -1,16 +1,32 @@
-## Hi there 👋
+# Anup Sahoo
 
-<!--
-**anupsahoo/anupsahoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build agents and then try to break them.
 
-Here are some ideas to get you started:
+I write **The Trust Layer**, a weekly newsletter on evals and agent reliability. Every edition ships with one script you can run on your laptop. Standard library only, no API keys, and every number in the article comes out of that script.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What the code found
+
+| Edition | The check | What came out |
+| --- | --- | --- |
+| [16. One Paragraph. That Is All It Took to Hack My Agent.](https://anupsahoo.github.io/trust-layer/16) | One paragraph hidden in a tool result | Hijacked 5 of 5 runs. 0 of 5 after a guard that sits outside the model. |
+| [17. I Trusted My Agent Judge. It Was Guessing the Whole Time.](https://anupsahoo.github.io/trust-layer/17) | An agent judge against 40 hand labels | Tone judge: 80% agreement, kappa 0.00. Rubric judge: 98%, kappa 0.93. |
+| [18. My Agent Did Nothing and Scored 100%.](https://anupsahoo.github.io/trust-layer/18) | Grade what changed, not what was said | 12 of 12 on the replies. 3 of 12 in the database. |
+| [19. Passed Once. Failed Forever.](https://anupsahoo.github.io/trust-layer/19) | 200 tasks, 20 runs each | pass@1 80%. pass^5 39%. |
+
+## Run one
+
+```
+git clone https://github.com/anupsahoo/multi-agent-ticket-triage
+cd multi-agent-ticket-triage/editions/tl-19-pass-k
+python pass_k.py
+```
+
+All edition code: [multi-agent-ticket-triage/editions](https://github.com/anupsahoo/multi-agent-ticket-triage/tree/main/editions)
+
+## Where to find me
+
+- Blog, every edition runs live in the browser: [anupsahoo.github.io](https://anupsahoo.github.io)
+- Newsletter: [The Trust Layer on LinkedIn](https://www.linkedin.com/newsletters/the-trust-layer-7470785250013388800/)
+- LinkedIn: [in/sahooanup](https://www.linkedin.com/in/sahooanup/)
+
+Found a number that does not reproduce on your machine? Open an issue. I read every one.
