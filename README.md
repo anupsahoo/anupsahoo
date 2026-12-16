@@ -13,15 +13,15 @@ I write **The Trust Layer**, a weekly newsletter on evals and agent reliability.
 | [18. My Agent Did Nothing and Scored 100%.](https://anupsahoo.github.io/trust-layer/18) | Grade what changed, not what was said | 12 of 12 on the replies. 3 of 12 in the database. |
 | [19. Passed Once. Failed Forever.](https://anupsahoo.github.io/trust-layer/19) | 200 tasks, 20 runs each | pass@1 80%. pass^5 39%. |
 
-## Run one
+## Check your own agent
 
 ```
-git clone https://github.com/anupsahoo/multi-agent-ticket-triage
-cd multi-agent-ticket-triage/editions/tl-19-pass-k
-python pass_k.py
+git clone https://github.com/anupsahoo/trust-layer
+cd trust-layer
+python3 check.py passk samples/runs.csv
 ```
 
-All edition code: [multi-agent-ticket-triage/editions](https://github.com/anupsahoo/multi-agent-ticket-triage/tree/main/editions)
+All edition code, and a `check.py` that runs the same checks on your own agent logs: [anupsahoo/trust-layer](https://github.com/anupsahoo/trust-layer)
 
 ## Where to find me
 
