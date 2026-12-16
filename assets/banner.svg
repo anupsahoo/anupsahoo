@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Anup Sahoo. I build agents and then try to break them. Writer of The Trust Layer.">
+  <rect width="1200" height="320" rx="16" fill="#14213d"/>
+  <rect x="56" y="54" width="6" height="150" fill="#fca311"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2">
+    <text x="84" y="68" fill="#9aa5b8">THE TRUST LAYER  ●  WEEKLY</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700">
+    <text x="84" y="132" font-size="58" fill="#ffffff">Anup Sahoo</text>
+    <text x="84" y="182" font-size="30" fill="#fca311">I build agents and then try to break them.</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" fill="#cbd5e1">
+    <text x="84" y="220">Every week I break a real agent on purpose and publish the code, the numbers and the fix.</text>
+  </g>
+  <rect x="930" y="54" width="214" height="150" rx="8" fill="#ffffff"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="950" y="98" font-size="30" font-weight="700" fill="#e4572e">80% → 39%</text>
+    <text x="950" y="128" font-size="14" fill="#14213d">pass@1 to pass^5</text>
+    <text x="950" y="150" font-size="14" fill="#14213d">200 tasks x 20 runs</text>
+    <text x="950" y="182" font-size="13" fill="#6b7280">edition 19</text>
+  </g>
+  <line x1="56" y1="258" x2="1144" y2="258" stroke="#33415c" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5">
+    <text x="56" y="290" fill="#9aa5b8">EVALS  ·  AGENT RELIABILITY  ·  LESSONS FROM PRODUCTION</text>
+    <text x="1144" y="290" fill="#ffffff" text-anchor="end">19 EDITIONS  ·  4 WITH RUNNABLE CODE</text>
+  </g>
+</svg>
